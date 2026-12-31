@@ -1,0 +1,14 @@
+{
+  "schema_version": "1",
+  "sources": [
+    {
+      "id": "fictional-001",
+      "text": "A fictional handbook: water freezes under suitable conditions. Синтетический пример.",
+      "sha256": "ce2910ce0e619d57e36a166385c0ab67dc428f52ff4a7b7bd03e800df7045428",
+      "rights": {
+        "internal_review": "ALLOW",
+        "public_quote": "ALLOW"
+      }
+    }
+  ]
+}
