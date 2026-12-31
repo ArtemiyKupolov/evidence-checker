@@ -1,0 +1,14 @@
+{
+  "schema_version": "1",
+  "operation": "public_quote",
+  "citations": [
+    {
+      "id": "quote-001",
+      "source_id": "fictional-001",
+      "source_sha256": "ce2910ce0e619d57e36a166385c0ab67dc428f52ff4a7b7bd03e800df7045428",
+      "start": 22,
+      "end": 61,
+      "quote": "water freezes under suitable conditions"
+    }
+  ]
+}
